@@ -1,0 +1,10 @@
+# Public repo: no secrets, no local env files, no build output.
+node_modules/
+.next/
+.vercel/
+.env
+.env.*
+*.pem
+*.key
+npm-debug.log*
+.DS_Store
